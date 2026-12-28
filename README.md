@@ -4,7 +4,7 @@
 
 Juhyung Ha, Yu Wang, Frangil M Ramirez, David J Crandall (Indiana University)
 
-[Paper](https://arxiv.org/abs/2612.16102)
+[Paper](https://arxiv.org/abs/2612.16102) · [Project page](https://juhha.github.io/rrsd/)
 
 RRSD speeds up autoregressive image generation without training or an extra model. When a
 drafted token is rejected, it resamples from the target model and, if a replacement is
